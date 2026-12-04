@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHRONOWORLD · 世界时钟</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%230b2a4a'/><circle cx='16' cy='16' r='11' fill='none' stroke='%2322d3ee' stroke-width='2'/><path d='M16 9v7l5 3' stroke='%2322d3ee' stroke-width='2' fill='none'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="world">
+  <header><div class="t">CHRONOWORLD</div><div class="s">世界时钟 · 同一时刻，不同经度</div></header>
+  <div class="utc">UTC <b id="utc">--:--:--</b></div>
+  <div class="cities" id="cities"></div>
+  <div class="add"><input type="text" id="search" placeholder="搜索城市（中英文）"><button id="add">+ 添加</button></div>
+  <div class="suggest" id="suggest"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
