@@ -1,0 +1,26 @@
+/* CHRONOWORLD · 深蓝+青 · 世界时钟网格 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#081f38;color:#d6ecf5;font-family:-apple-system,"Segoe UI","PingFang SC",sans-serif;min-height:100vh}
+.world{max-width:1100px;margin:0 auto;padding:40px 24px 70px}
+header{text-align:center;margin-bottom:30px}
+.t{font-family:ui-monospace,monospace;font-size:26px;font-weight:800;letter-spacing:6px;color:#22d3ee}
+.s{font-size:11px;color:#5b8ba8;letter-spacing:2px;margin-top:8px}
+.utc{text-align:center;font-family:ui-monospace,monospace;font-size:12px;color:#5b8ba8;letter-spacing:2px;margin-bottom:34px}
+.utc b{color:#22d3ee;font-size:18px;margin-left:8px}
+.cities{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-bottom:30px}
+.city{background:linear-gradient(145deg,#0e2c4a,#0a2440);border:1px solid #1c4a68;border-radius:12px;padding:22px;position:relative}
+.city .cname{font-family:Georgia,serif;font-size:15px;color:#d6ecf5}
+.city .czone{font-family:ui-monospace,monospace;font-size:9px;color:#5b8ba8;letter-spacing:1px;margin-top:4px}
+.city .ctime{font-family:ui-monospace,monospace;font-size:34px;color:#22d3ee;margin:16px 0 4px;font-weight:300}
+.city .cdate{font-family:ui-monospace,monospace;font-size:10px;color:#5b8ba8}
+.city .x{position:absolute;top:12px;right:14px;background:none;border:0;color:#3a6480;font-size:17px;cursor:pointer}
+.city .x:hover{color:#ff6b6b}
+.city.night .ctime{color:#7dd3fc}
+.add{display:flex;gap:10px;max-width:520px;margin:0 auto}
+.add input{flex:1;background:#0e2c4a;border:1px solid #1c4a68;color:#d6ecf5;border-radius:8px;padding:12px 14px;font-size:13px;outline:none}
+.add input:focus{border-color:#22d3ee}
+.add button{background:#22d3ee;color:#081f38;border:0;padding:12px 22px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer}
+.suggest{max-width:520px;margin:12px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.suggest span{background:#0e2c4a;border:1px solid #1c4a68;padding:6px 12px;border-radius:16px;font-size:11px;color:#7fb3cc;cursor:pointer}
+.suggest span:hover{border-color:#22d3ee;color:#22d3ee}
+@media(max-width:600px){.cities{grid-template-columns:1fr 1fr}.city .ctime{font-size:26px}}
